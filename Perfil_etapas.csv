@@ -1,0 +1,7 @@
+etapa,N,tiempo_ms_mediana
+imperativo completo (referencia),100000,369.101
+funcional completo,100000,553.612
+funcional: map enriquecer_producto,100000,258.311
+funcional: reduce totales,100000,134.934
+funcional: reduce por categoría,100000,143.152
+funcional: generador de alertas,100000,26.869

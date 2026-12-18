@@ -1,0 +1,11 @@
+paradigma,N,repeticiones,tiempo_ms_promedio,tiempo_ms_min,tiempo_ms_max,memoria_peak_MB_promedio,equivalencia
+funcional,100,3,0.8236,0.6816,0.9017,0.0268,True
+imperativo,100,3,0.5042,0.4373,0.5673,0.0182,True
+funcional,1000,3,5.044,5.0359,5.0572,0.1518,True
+imperativo,1000,3,3.4547,3.3705,3.534,0.1516,True
+funcional,10000,3,55.2262,51.7378,60.9996,1.4266,True
+imperativo,10000,3,35.831,33.5556,37.8612,1.4832,True
+funcional,100000,3,570.0468,534.1285,609.302,14.1919,True
+imperativo,100000,3,357.406,334.4062,374.8928,14.7236,True
+funcional,1000000,3,5695.5808,5591.7904,5778.1581,142.3322,True
+imperativo,1000000,3,3745.4703,3705.2083,3795.4869,147.763,True

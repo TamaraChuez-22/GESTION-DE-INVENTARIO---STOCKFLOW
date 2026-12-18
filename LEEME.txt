@@ -1,0 +1,14 @@
+Dependencias de STOCKFLOW
+
+Instalación (desde la carpeta raíz del proyecto):
+  pip install -r Dependencias/requirements.txt
+
+Versiones instaladas en el equipo donde se hicieron las mediciones vigentes
+(Windows 11, CPython 3.14.5):
+  pytest 9.2.0
+  matplotlib 3.11.2
+  reportlab 5.1.3
+
+La lógica, el generador y los benchmarks solo usan la biblioteca estándar.
+Si tu docente pide los paquetes incluidos en esta carpeta, descárgalos con:
+  pip download -r Dependencias/requirements.txt -d Dependencias

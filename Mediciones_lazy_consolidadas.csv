@@ -1,0 +1,5 @@
+paradigma,N,repeticiones,tiempo_ms_promedio,tiempo_ms_min,tiempo_ms_max,memoria_peak_MB_promedio,equivalencia
+inmediata,100000,3,565.051,531.6215,592.3632,14.1917,True
+perezosa,100000,3,1105.5622,1081.1344,1145.1041,4.7298,True
+inmediata,1000000,3,5797.7063,5579.7435,6001.6015,142.3319,True
+perezosa,1000000,3,11155.5513,11125.931,11204.4472,47.2008,True
